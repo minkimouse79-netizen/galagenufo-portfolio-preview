@@ -19,13 +19,6 @@ function playVideo() {
 }
 
 if (video) {
-  const mobilePoster = window.matchMedia('(max-width: 768px)');
-  const syncPoster = () => {
-    video.poster = mobilePoster.matches ? 'assets/img/showreel-poster-mobile.jpg' : 'assets/img/showreel-poster.jpg';
-  };
-  syncPoster();
-  mobilePoster.addEventListener('change', syncPoster);
-
   const loading = document.createElement('div');
   loading.className = 'video-loading';
   loading.setAttribute('role', 'status');
